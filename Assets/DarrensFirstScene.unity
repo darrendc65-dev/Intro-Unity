@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 1640969471}
   - component: {fileID: 1640969470}
   - component: {fileID: 1640969469}
+  - component: {fileID: 1640969473}
   m_Layer: 0
   m_Name: Block
   m_TagString: Untagged
@@ -231,6 +232,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1640969473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640969468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f29a8b1e32875dc4f81bc9377835939a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1654959016
 GameObject:
   m_ObjectHideFlags: 0
